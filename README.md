@@ -54,6 +54,16 @@ The top four models are effectively tied: their differences are smaller than the
 These are associations, not proven causes. Retention ideas worth A/B testing: incentives for yearly
 contracts, first-year onboarding support, and tech support or security bundles.
 
+## Web app
+
+The Streamlit dashboard has four pages:
+
+- **Overview:** churn rates and estimated monthly revenue at risk.
+- **Customer risk check:** look up or enter a customer, see the risk, the factors behind it and
+  what-if retention actions (model estimates, not proven effects).
+- **Priority list:** active or uploaded customers ranked by risk, with filters and CSV download.
+- **Model performance:** test results, model comparison and important inputs.
+
 ## Dataset
 
 [Telco Customer Churn](https://www.kaggle.com/datasets/blastchar/telco-customer-churn), an IBM sample dataset:
@@ -72,7 +82,7 @@ contracts, first-year onboarding support, and tech support or security bundles.
 ## Project structure
 
 ```
-├── app/streamlit_app.py        # web demo
+├── app/streamlit_app.py        # web dashboard
 ├── data/                       # dataset and a sample input file
 ├── models/churn_model.joblib   # trained model
 ├── notebooks/churn_analysis.ipynb
@@ -83,7 +93,8 @@ contracts, first-year onboarding support, and tech support or security bundles.
 │   ├── features.py             # feature engineering and preprocessing
 │   ├── eda.py                  # exploratory charts
 │   ├── train.py                # tuning, comparison, evaluation
-│   └── predict.py              # score new customers
+│   ├── predict.py              # score new customers
+│   └── insights.py             # explanations and what-if analysis
 ├── tests/                      # pytest tests
 └── requirements.txt
 ```
