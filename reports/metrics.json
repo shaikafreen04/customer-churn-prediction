@@ -1,0 +1,59 @@
+{
+  "best_model": "XGBoost",
+  "best_params": {
+    "model__learning_rate": 0.02,
+    "model__max_depth": 2,
+    "model__n_estimators": 300
+  },
+  "train_rows": 5634,
+  "test_rows": 1409,
+  "test_churners": 374,
+  "test_roc_auc": 0.8454674623472578,
+  "test_pr_auc": 0.6628884644274233,
+  "test_brier": 0.13566924631595612,
+  "default_threshold": {
+    "threshold": 0.5,
+    "accuracy": 0.7998580553584103,
+    "precision": 0.6619718309859155,
+    "recall": 0.5026737967914439,
+    "f1": 0.5714285714285714,
+    "confusion_matrix": [
+      [
+        939,
+        96
+      ],
+      [
+        186,
+        188
+      ]
+    ]
+  },
+  "tuned_threshold": {
+    "threshold": 0.35915690660476685,
+    "accuracy": 0.7821149751596878,
+    "precision": 0.5717344753747323,
+    "recall": 0.713903743315508,
+    "f1": 0.6349583828775267,
+    "confusion_matrix": [
+      [
+        835,
+        200
+      ],
+      [
+        107,
+        267
+      ]
+    ]
+  },
+  "top_10_percent": {
+    "customers": 141,
+    "churn_rate": 0.7446808510638298,
+    "share_of_churners": 0.2807486631016043
+  },
+  "top_20_percent": {
+    "customers": 282,
+    "churn_rate": 0.6666666666666666,
+    "share_of_churners": 0.5026737967914439
+  },
+  "sklearn_version": "1.9.1"
+}
